@@ -1,0 +1,14 @@
+# Mengabaikan file Node.js (Frontend)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env
+frontend/.env.local
+
+# Mengabaikan file Python/Django (Backend)
+backend/venv/
+backend/env/
+backend/__pycache__/
+backend/*.pyc
+backend/db.sqlite3
+backend/.env
