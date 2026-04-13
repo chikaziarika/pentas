@@ -23,9 +23,11 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-%y0153v%z==%8@4!=*&#ol_$-7*qxvuy!(@evx8@q$!!$4p_g5'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+# DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+# ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['pentasconstruction.com', 'www.pentasconstruction.com']
 
 
 # Application definition
@@ -121,9 +123,14 @@ STATIC_URL = 'static/'
 
 CORS_ALLOW_ALL_ORIGINS = True
 
+# CORS_ALLOWED_ORIGINS = [
+#     "http://localhost:3000", 
+#     "https://pentasconstruction.com",
+# ]
+
 CORS_ALLOWED_ORIGINS = [
-    "http://localhost:3000", 
     "https://pentasconstruction.com",
+    "https://www.pentasconstruction.com",
 ]
 
 
